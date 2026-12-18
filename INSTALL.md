@@ -22,7 +22,7 @@ npx skills add JeganZhao/order-keeper --skill order-keeper
 
 明说任意一句启动：
 
-- 「叫秩序者」
+- 「秩序者」
 - 「大排查」
 - 「排查冲突」
 - 「旧口径排查」
