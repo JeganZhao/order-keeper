@@ -2,6 +2,8 @@
 
 规矩大改之后的全盘清账工具，专为 Muse（Meta 的个人 AI 助手）设计并在 Muse 上实跑验证。其他 agent 能不能通用，我们没有验证过，不保证。
 
+> **English:** order-keeper is a manually triggered audit skill built and verified on Muse (Meta's personal AI assistant). It scans long-term memory, persona and rule files, skill indexes, scheduled jobs and notes for stale or conflicting instructions, lists findings without changing anything, and only cleans up after explicit approval, followed by residual checks and independent verification. Compatibility with other agents is untested and not guaranteed.
+
 ## 它解决什么
 
 你改了一条规矩、砍掉一个项目、换了一个说法——但旧句还散落在长期记忆、人格文件、规矩文件、技能索引、定时任务、笔记、空间文案和外部副本里，继续教助手按旧口径干活。冲突不会自己消失，只会在下一次开工时爆。
