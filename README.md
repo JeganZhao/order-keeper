@@ -35,9 +35,6 @@ npx skills add JeganZhao/order-keeper --skill order-keeper
 只认手动触发，明说一句：
 
 - 「秩序者」
-- 「大排查」
-- 「排查冲突」
-- 「旧口径排查」
 
 规矩变更本身不自动触发——它是重武器，常跑必漏扫。
 
