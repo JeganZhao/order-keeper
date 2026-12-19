@@ -34,11 +34,9 @@ Different directory names are fine: on first run, have your assistant map the sh
 
 ## Usage
 
-Manual trigger only. Say one line:
+After a major rule change, a dropped project, or a renamed concept, say 「秩序者」 (order-keeper) in chat and it starts the full audit.
 
-- 「秩序者」 (order-keeper)
-
-A rule change by itself never auto-triggers it — this is a heavy weapon, and running it routinely means missing things.
+It never starts on its own — a full audit is heavy work. Running it once after a big change beats running it every day.
 
 ## License
 
