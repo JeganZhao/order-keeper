@@ -8,7 +8,7 @@ order-keeper is a skill built specifically for Muse, and it does one thing: rest
 
 You change a rule, drop a project, or rename something, and the old wording still lives on in long-term memory, persona files, rule files, skill indexes, scheduled jobs, notes, space copy and external copies, still making Muse work by the old rules. Conflicts don't disappear on their own; they blow up at the start of the next task.
 
-Field record: one full-file conflict audit found 11 items to fix; one workspace-wide stale-rule audit found 53 conflict groups (about 18 heavy, 20 medium, 15 minor), all fixed with independent verification PASS.
+Field record: one full-file conflict audit found 11 items to fix; one workspace-wide stale-rule audit found 53 conflict groups (about 18 heavy, 20 medium, 15 minor), all fixed with independent verification PASS. Each audit also checks four memory-health items: refusal-sample residue, persona ratio, compaction pollution, and the 40k-character line.
 
 ## Install
 
@@ -16,11 +16,11 @@ Field record: one full-file conflict audit found 11 items to fix; one workspace-
 npx skills add JeganZhao/order-keeper --skill order-keeper
 ```
 
-Or copy the `skills/order-keeper/` directory into your skills folder manually and restart your assistant.
+Or copy the `skills/order-keeper/` directory into your skills folder manually and restart Muse.
 
 ## Directory prerequisites
 
-The skill assumes your assistant's workspace looks roughly like this, and scans it block by block:
+The skill assumes your Muse workspace looks roughly like this, and scans it block by block:
 
 - Long-term memory: `MEMORY.md`, `memory/`
 - Persona and rules: `SOUL.md`, `IDENTITY.md`, `AGENTS.md` (or equivalents)
@@ -28,7 +28,7 @@ The skill assumes your assistant's workspace looks roughly like this, and scans 
 - Goals and scenes: `goals/`, `memory/scenes/`
 - Scheduled jobs, notes, space copy, external copies: wherever yours actually live
 
-Different directory names are fine: on first run, have your assistant map the blocks above to your actual directories. If a block doesn't exist for you (no role files, no spaces), mark it "skip" with a reason at the top of the list; the rest still works. An assistant with no long-term memory files is not a fit for this skill — long-term memory and rules are exactly what it audits.
+Different directory names are fine: on first run, have Muse map the blocks above to your actual directories. If a block doesn't exist for you (no role files, no spaces), mark it "skip" with a reason at the top of the list; the rest still works. If you have no long-term memory files, skip this skill. Long-term memory and rules are exactly what it audits.
 
 ## Usage
 
