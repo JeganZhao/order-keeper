@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README.en.md)
 
-order-keeper is a cleanup tool I built for my own Muse (Meta's personal AI assistant): after a major rule change, it audits the whole workspace for old-vs-new conflicts. Verified running on my Muse; whether it works with other agents, I haven't tested and can't guarantee.
+order-keeper is a skill built specifically for Muse, and it does one thing: restore order. After a major rule change, the old wording stays in memory and rule files, fighting the new rules, and my Muse gets dumber the more I use it. Say 「秩序者」 and it audits everything, lists findings without changing anything, and only deletes item by item after I approve. Once the conflicting old wording is gone, Muse works by one set of rules again, and order is restored.
 
 ## What it solves
 
