@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README.en.md)
 
-A full-audit cleanup tool for after your rules change. Built for Muse (Meta's personal AI assistant) and verified running on Muse. Whether it works with other agents is untested and not guaranteed.
+A full-audit cleanup tool for after your rules change. Built for Muse (Meta's personal AI assistant) and verified running on my own Muse. Whether it works with other agents, I haven't tested and can't guarantee.
 
 ## What it solves
 
