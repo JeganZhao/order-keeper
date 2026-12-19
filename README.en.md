@@ -6,9 +6,7 @@ order-keeper is a skill built specifically for Muse, and it does one thing: rest
 
 ## What it solves
 
-You change a rule, drop a project, or rename something — but the old wording still lives on in long-term memory, persona files, rule files, skill indexes, scheduled jobs, notes, space copy and external copies, still teaching your assistant to work by the old rules. Conflicts don't disappear on their own; they blow up at the start of the next task.
-
-Say 「秩序者」 and it audits all of those places, finds the sentences that contradict each other, and **lists them without changing anything**. You decide what stays, what goes, and what counts as an exception; after approval it cleans up item by item, checks for residue, runs independent verification, and closes each item. It also checks four memory-health items: refusal-sample residue, persona ratio, compaction pollution, and the 40k-character line.
+You change a rule, drop a project, or rename something, and the old wording still lives on in long-term memory, persona files, rule files, skill indexes, scheduled jobs, notes, space copy and external copies, still making Muse work by the old rules. Conflicts don't disappear on their own; they blow up at the start of the next task.
 
 Field record: one full-file conflict audit found 11 items to fix; one workspace-wide stale-rule audit found 53 conflict groups (about 18 heavy, 20 medium, 15 minor), all fixed with independent verification PASS.
 
@@ -34,9 +32,7 @@ Different directory names are fine: on first run, have your assistant map the bl
 
 ## Usage
 
-After a major rule change, a dropped project, or a renamed concept, say 「秩序者」 (order-keeper) in chat and it starts the full audit.
-
-It never starts on its own — a full audit is heavy work. Running it once after a big change beats running it every day.
+After a major rule change, a dropped project, or a renamed concept, just say 「秩序者」 (order-keeper) in chat. It never starts on its own. A full audit is heavy work, and running it once after a big change beats running it every day.
 
 ## License
 
