@@ -25,9 +25,13 @@ After changing rules, dropping a project, or renaming something, just say "秩�
 What happens when it runs:
 
 1. It writes down the current rules and derives the old-wording keywords for you to check;
-2. It scans the enumerated scope for old-vs-new conflicts, runs four memory-health checks along the way (refusal-sample residue, persona ratio, compaction pollution, and the 40k-character line — finding the disease in the memory itself, so order is restored cleanly), and lists everything with evidence and suggested fixes, changing nothing;
+2. It scans the enumerated scope for old-vs-new conflicts, runs four memory-health checks along the way (refusal-sample residue, persona ratio, compaction pollution, and the 40k-character line — finding the disease in the memory itself, so order is restored cleanly), scans for residue from deleted projects (hidden directories, leftover workspace directories, trash entries, retired scheduled-job definitions and archives, token files reported by location only, large caches by size only), and lists everything with evidence and suggested fixes, changing nothing;
 3. You only mark exceptions; the rest is deleted or edited as suggested, nothing moves until you reply, and heavy conflicts and deletions always need explicit approval; backups are made before edits and deletions go to the trash; scheduled jobs, space copy and external copies get recommendations only, never edited live;
 4. It rescans to verify, an independent checker spot-checks the work, and it closes out item by item.
+
+## Changelog
+
+- 2026-12-28: Added deleted-project residue scanning. When triggered, it enumerates hidden directories, leftover workspace directories, trash entries, retired scheduled-job definitions and archives, token and credential files (location only), and large caches (size only), lists them, and deletes only after explicit approval — never automatic cleanup. It exists because I deleted a project and only removed the visible pile; the residue surfaced days later.
 
 ## License
 
